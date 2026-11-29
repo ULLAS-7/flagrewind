@@ -4,7 +4,8 @@
 - **Track:** Track 02 — AI Agents & Feature Flags
 - **Repository:** https://github.com/Shashankcodelover/flagrewind
 - **Live Demo (Read-Only Showcase):** https://flagrewind.shashankshashi831431.workers.dev
-- **Demo Video:** https://github.com/Shashankcodelover/flagrewind/blob/main/demo/flagrewind-demo.mp4
+- **Demo Video (Direct MP4):** https://github.com/ULLAS-7/flagrewind/releases/download/demo-v1/flagrewind-demo.mp4
+- **Demo Video (GitHub Blob):** https://github.com/ULLAS-7/flagrewind/blob/main/demo/flagrewind-demo.mp4
 
 ---
 
